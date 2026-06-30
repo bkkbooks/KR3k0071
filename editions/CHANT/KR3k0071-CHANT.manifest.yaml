@@ -1,0 +1,285 @@
+canonical_identifier: bkk:krp/KR3k0071/CHANT/v1
+canonical_location: https://kanripo.org/bkk/KR3k0071/CHANT/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 中秘元本
+  identifiers:
+    krp: KR3k0071
+  tags:
+    kr-categories: KR3k
+  source:
+    repository: tls-texts
+    path: data/tls/KR3k0071.xml
+  edition:
+    short: CHANT
+assets:
+  parts:
+  - {seq: 1, filename: KR3k0071_001-CHANT.yaml, hash: 'sha256:eb4cf161709a63ca042b5a60512dc500a23fc6858e7869c2944ec4a79fb864d5'}
+  - {seq: 2, filename: KR3k0071_002-CHANT.yaml, hash: 'sha256:47cb4d89d31b961f272775d29df08dff1717339314ce56b197d2c1cccb19b1e6'}
+  - {seq: 3, filename: KR3k0071_003-CHANT.yaml, hash: 'sha256:9005c5345c14d403979141bdb11adfcfb87fd221893c0629b5c589273c7e4b78'}
+  - {seq: 4, filename: KR3k0071_004-CHANT.yaml, hash: 'sha256:6c9640ef3309549b5b0809b8089f5a381b3d804feba165e1d9a1de7eade33d01'}
+  - {seq: 5, filename: KR3k0071_005-CHANT.yaml, hash: 'sha256:20f735deb917932b294c4618adc567456e21cbad96a3311d68446854c19f9c9e'}
+  - {seq: 6, filename: KR3k0071_006-CHANT.yaml, hash: 'sha256:8ead19a2fab4b5d69c6d0ab9223594c1c0378a43e94afb8d5d4114b65eb9af0e'}
+  - {seq: 7, filename: KR3k0071_007-CHANT.yaml, hash: 'sha256:fc0792bb58b443a6ffdc840fcdc7252d9a20c5dc852f2fd30a70685ca09e0ad9'}
+  - {seq: 8, filename: KR3k0071_008-CHANT.yaml, hash: 'sha256:b6b58623227b0e19582bf1fd54adefda357e64a19d10d59c25013b5371cc7dad'}
+  - {seq: 9, filename: KR3k0071_009-CHANT.yaml, hash: 'sha256:eb04f1dbcef949632467086b5df386d3dcd5973f91462348c23f598f1939fc03'}
+  - {seq: 10, filename: KR3k0071_010-CHANT.yaml, hash: 'sha256:effa18d2fc1a247a00bfd4b13f7cebf4f90ff0ae6ac8def64c66164e8e3a3382'}
+  - {seq: 11, filename: KR3k0071_011-CHANT.yaml, hash: 'sha256:80a3f7a3664f42e895beaee2efa222e357d95d01e45f19311fe8fa41429c8767'}
+  - {seq: 12, filename: KR3k0071_012-CHANT.yaml, hash: 'sha256:d2723589e8b46ff12a7744e3b357a58f51a4122c2f6ed24585ca4a1748bef247'}
+  - {seq: 13, filename: KR3k0071_013-CHANT.yaml, hash: 'sha256:c1a8729279c6232bf2ea618e39d51024ac863d507f089a8ce2ac3cb2420200e4'}
+  - {seq: 14, filename: KR3k0071_014-CHANT.yaml, hash: 'sha256:c1e0204a47286b4e6c931a333d7f3eaddf4818599b36727d8084590b6e464e3f'}
+  - {seq: 15, filename: KR3k0071_015-CHANT.yaml, hash: 'sha256:ac08f3d5799818ab8cb288f9830ba97bc5461114e930b26993bc0a8e392195e8'}
+  - {seq: 16, filename: KR3k0071_016-CHANT.yaml, hash: 'sha256:66f194b48aede9bbe7b7d318db856b8c70f68af7864a419315b0bccb15f7041d'}
+  - {seq: 17, filename: KR3k0071_017-CHANT.yaml, hash: 'sha256:1d60c8b646b01350b53e098c4180f3dfa07e3cf156a6e3381ccddcaab9744ce0'}
+  - {seq: 18, filename: KR3k0071_018-CHANT.yaml, hash: 'sha256:f986e9781d0ddc24c6000ff11d9115833fa5024d82f58130d91ec08e63de005c'}
+  - {seq: 19, filename: KR3k0071_019-CHANT.yaml, hash: 'sha256:8ba09f3eef715748dacff11a1934ba28b00cc78a6f62adc8326b3f9d6a454031'}
+  - {seq: 20, filename: KR3k0071_020-CHANT.yaml, hash: 'sha256:65db0e15c7ef134f4cc54a6035adb998064c4811a2ad9c510df1c356cae4936b'}
+  - {seq: 21, filename: KR3k0071_021-CHANT.yaml, hash: 'sha256:89939b5b2b7341239d021cb36e6f70f2ca7abeb92081297016404eb9e505623d'}
+  - {seq: 22, filename: KR3k0071_022-CHANT.yaml, hash: 'sha256:b1fefb4e27c6b3ba9cbf4b2f1459e4900e1314f6b12d7864aef642bb5f1de1c2'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR3k0071_001-CHANT.markers.yaml, hash: 'sha256:ad7c60cb45f38cd59b6c57c5d0b0fec605ec487452cf7ed64cf5391041d8f531'}
+  - {seq: 2, role: markers, filename: assets/KR3k0071_002-CHANT.markers.yaml, hash: 'sha256:d5a36c77fd417b72f54190355f1e9e51583dc7b4fc52b4e48fbc6e20e8eafff4'}
+  - {seq: 3, role: markers, filename: assets/KR3k0071_003-CHANT.markers.yaml, hash: 'sha256:7a1be17bd3ddff7fc361db67a26cf7960b29345f6f77a28aeac3213e5f181d74'}
+  - {seq: 4, role: markers, filename: assets/KR3k0071_004-CHANT.markers.yaml, hash: 'sha256:7e20a71f9d104e44219f56b7fc44f3d73f62d9f0915201210696e6ed11caeb8a'}
+  - {seq: 5, role: markers, filename: assets/KR3k0071_005-CHANT.markers.yaml, hash: 'sha256:8e7a1e5c3849864f3c8a31da9a8af7067915200dd7dd6b2e624f91035335755d'}
+  - {seq: 6, role: markers, filename: assets/KR3k0071_006-CHANT.markers.yaml, hash: 'sha256:f65a9fed7b72a809a4b160e6ae1c5f8dd4e0c06cd5618771f9278122c2072e04'}
+  - {seq: 7, role: markers, filename: assets/KR3k0071_007-CHANT.markers.yaml, hash: 'sha256:5f656a26548860f13bfb4581875346eaf689d27dad8972f5f077c4f4f21a526e'}
+  - {seq: 8, role: markers, filename: assets/KR3k0071_008-CHANT.markers.yaml, hash: 'sha256:79fbf29166cdaa06a7f9c86dec42ceedd682854cd329ab3e0d14ca370adfd89a'}
+  - {seq: 9, role: markers, filename: assets/KR3k0071_009-CHANT.markers.yaml, hash: 'sha256:1340af61622c88b38daf68ab3fa27e559b2003d0e314ead101c4e67289f90f9f'}
+  - {seq: 10, role: markers, filename: assets/KR3k0071_010-CHANT.markers.yaml, hash: 'sha256:94152e2de31133abba1d6e42f3a6196d73a29f9fb990e33d5e6259d2c8f06976'}
+  - {seq: 11, role: markers, filename: assets/KR3k0071_011-CHANT.markers.yaml, hash: 'sha256:069a365192167f033c3624cfcf90fee37971d2e863fbe8e5d7c8b4d66b392dac'}
+  - {seq: 12, role: markers, filename: assets/KR3k0071_012-CHANT.markers.yaml, hash: 'sha256:669c50f8e45bd23fe614e08d24bfae8c3961d686b4fb57f53a9739f5aa6c4255'}
+  - {seq: 13, role: markers, filename: assets/KR3k0071_013-CHANT.markers.yaml, hash: 'sha256:7b3be3138c52e21b0042e41c7d01f8c1d1fab9796e7a42acec9d9bd03cbc856c'}
+  - {seq: 14, role: markers, filename: assets/KR3k0071_014-CHANT.markers.yaml, hash: 'sha256:926c0cba3320a50cd8c1936aa04142ac5c6ef63433015406567be79e837700d9'}
+  - {seq: 15, role: markers, filename: assets/KR3k0071_015-CHANT.markers.yaml, hash: 'sha256:7e3c8dae59683e2ce4af9bc8600863d73880fe6627eb411b39e5b058640a7820'}
+  - {seq: 16, role: markers, filename: assets/KR3k0071_016-CHANT.markers.yaml, hash: 'sha256:2da0ba3f4807c1df5d8ca3e4968b5aafb060d4dd30d634fbe5c0a0024c48adf0'}
+  - {seq: 17, role: markers, filename: assets/KR3k0071_017-CHANT.markers.yaml, hash: 'sha256:b51bdc01050dff238f24277017d06060aa6b4f0deaa831bc9cb2532e2cec609c'}
+  - {seq: 18, role: markers, filename: assets/KR3k0071_018-CHANT.markers.yaml, hash: 'sha256:83cfcb39b08e05ac99093dc91bd7048ce98e47b7dff029d5b263091a830f61e5'}
+  - {seq: 19, role: markers, filename: assets/KR3k0071_019-CHANT.markers.yaml, hash: 'sha256:597fd35354eb251fb954d3ea4a67904014018446489a48c851f7b2e4213e0b80'}
+  - {seq: 20, role: markers, filename: assets/KR3k0071_020-CHANT.markers.yaml, hash: 'sha256:8c41e967841e3ba7099f79eacf73137f2cfde96e666b058b1a73a5a1df0c7cd5'}
+  - {seq: 21, role: markers, filename: assets/KR3k0071_021-CHANT.markers.yaml, hash: 'sha256:f2d27eb46059ab3be2969867ffe5d1304ece699a143524cce8bc8ebd3eaf7efe'}
+  - {seq: 22, role: markers, filename: assets/KR3k0071_022-CHANT.markers.yaml, hash: 'sha256:6068ee4cc3bcc02a7971f0b8bea73b6de3cf16a83b8bd6381e9e76675e81d7e5'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR3k0071_CHANT_001-1a.1-h
+    span:
+    - front
+    - 0
+    - 364
+  label: 中秘元本序
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3k0071_CHANT_002-1a.1-h
+    span:
+    - body
+    - 0
+    - 3499
+  label: 天子命令
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3k0071_CHANT_003-1a.1-h
+    span:
+    - body
+    - 0
+    - 3824
+  label: 官職名事上
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR3k0071_CHANT_004-1a.1-h
+    span:
+    - body
+    - 0
+    - 3896
+  label: 父母奉養
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR3k0071_CHANT_005-1a.1-h
+    span:
+    - body
+    - 0
+    - 4101
+  label: 心體狀貌上
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR3k0071_CHANT_006-1a.1-h
+    span:
+    - body
+    - 0
+    - 3540
+  label: 廟堂學校
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR3k0071_CHANT_007-1a.1-h
+    span:
+    - body
+    - 0
+    - 3006
+  label: 倉場庫務
+  type: section
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR3k0071_CHANT_008-1a.1-h
+    span:
+    - body
+    - 0
+    - 4978
+  label: 看謁往復
+  type: section
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR3k0071_CHANT_009-1a.1-h
+    span:
+    - body
+    - 0
+    - 2631
+  label: 招朋迎待
+  type: section
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR3k0071_CHANT_010-1a.1-h
+    span:
+    - body
+    - 0
+    - 5212
+  label: 筵宴集會
+  type: section
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR3k0071_CHANT_011-1a.1-h
+    span:
+    - body
+    - 0
+    - 4002
+  label: 跂慕攀附
+  type: section
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR3k0071_CHANT_012-1a.1-h
+    span:
+    - body
+    - 0
+    - 3823
+  label: 知巳薦拔
+  type: section
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR3k0071_CHANT_013-1a.1-h
+    span:
+    - body
+    - 0
+    - 4538
+  label: 稟覆遲俟
+  type: section
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR3k0071_CHANT_014-1a.1-h
+    span:
+    - body
+    - 0
+    - 5355
+  label: 天地日月上
+  type: section
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR3k0071_CHANT_015-1a.1-h
+    span:
+    - body
+    - 0
+    - 4671
+  label: 州郡地理上
+  type: section
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR3k0071_CHANT_016-1a.1-h
+    span:
+    - body
+    - 0
+    - 3918
+  label: 舟船帆席
+  type: section
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR3k0071_CHANT_017-1a.1-h
+    span:
+    - body
+    - 0
+    - 4429
+  label: 新刻呂涇野先生校正中秘元本卷之十六新安吳明郊子野閱車書樓王養恬梓行
+  type: section
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR3k0071_CHANT_018-1a.1-h
+    span:
+    - body
+    - 0
+    - 3902
+  label: 技術雜藝
+  type: section
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR3k0071_CHANT_019-1a.1-h
+    span:
+    - body
+    - 0
+    - 5618
+  label: 賄賂關節
+  type: section
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR3k0071_CHANT_020-1a.1-h
+    span:
+    - body
+    - 0
+    - 4260
+  label: 邊垂疆境
+  type: section
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR3k0071_CHANT_021-1a.1-h
+    span:
+    - body
+    - 0
+    - 5945
+  label: 疾病安否上
+  type: section
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR3k0071_CHANT_022-1a.1-h
+    span:
+    - front
+    - 0
+    - 257
+  label: 事類中秘元本後序
+  type: section
+  level: 1
+hash: sha256:1fe691a277fe4e9d43154e1e83ad1318726f0932ec86d8b1c904c12615496f58
