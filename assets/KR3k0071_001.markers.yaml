@@ -1,7 +1,7 @@
 canonical_identifier: bkk:krp/KR3k0071/bkk/v1/markers/1
 seq: 1
 markers:
-  front:
+  body:
   - {type: substitution, offset: 1, original: 秘, replacement: 祕, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20732}}
   - {type: xml-element, offset: 5, content: '', id: KR3k0071_CHANT_001-bkkxmlele1, name: p, role: open}
   - {type: 'tls:seg', offset: 5, content: '', id: KR3k0071_CHANT_001-1a.1}
@@ -158,6 +158,5 @@ markers:
   - {type: 'tls:seg', offset: 350, content: '', id: KR3k0071_CHANT_001-2a.3}
   - {type: punctuation, offset: 364, content: 。, id: KR3k0071_CHANT_001-bkkpn82}
   - {type: xml-element, offset: 364, content: '', id: KR3k0071_CHANT_001-bkkxmlele6, name: p, role: close}
-  body: []
   back: []
-hash: sha256:56778a38bdbedd8be949a8c7f3c54726099fe58a8031d20d8e2e074178ca0834
+hash: sha256:f04f3b2f1fbd0405d87f2ae89feced12c2a1f7d3ec0a97fd59e624dcec61c637
